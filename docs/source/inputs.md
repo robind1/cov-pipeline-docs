@@ -34,12 +34,6 @@ nextflow run oucru-id/SARS-CoV-2-to-fhir-full -r v2.0.0 -profile docker \
 unique after conversion to a FHIR id (non-alphanumeric characters other than `-` become `-`, so
 `COV_1` and `COV.1` both normalize to `COV-1` and are rejected).
 
-```{warning}
-Use laboratory accessions as sample ids. Sample ids appear in the PHI-free genomic FHIR output.
-The pipeline emits a warning if a sample id is 16 digits long (looks like an Indonesian national ID
-number / NIK).
-```
-
 ## Legacy folder inputs
 
 ```bash
